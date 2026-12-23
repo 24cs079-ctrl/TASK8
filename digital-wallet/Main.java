@@ -131,6 +131,6 @@ public class Main {
         }
         DigitalWallet.displayTransactionSummary();
 
-        scanner.close();
+        
     }
 }
