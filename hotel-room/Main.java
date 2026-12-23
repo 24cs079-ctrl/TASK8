@@ -124,6 +124,6 @@ public class Main {
         System.out.printf("%.2f%n", discount);
         System.out.printf("%.2f%n", finalAmount);
 
-        scanner.close();
+    
     }
 }
