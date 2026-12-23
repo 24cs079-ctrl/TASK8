@@ -108,6 +108,6 @@ public class Main {
         }
 
         plant.displayReport();
-        scanner.close();
+        
     }
 }
